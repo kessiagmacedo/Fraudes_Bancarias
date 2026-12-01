@@ -1,0 +1,16 @@
+numpy
+pandas
+polars
+duckdb
+scipy
+matplotlib
+seaborn
+plotly
+scikit-learn
+imbalanced-learn
+xgboost
+lightgbm
+catboost
+shap
+joblib
+jupyter
